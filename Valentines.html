@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance_Task</title>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy Valentine's Day ❤️❤️❤️</h1>
+    <h2>To Someone Special</h2>
+
+    <p>
+      You make every day brighter and more meaningful. Thank you for being a
+      wonderful part of my life. May your heart always be filled with love and happiness.
+    </p>
+
+    <a href="https://www.tiktok.com/@cyril.manuzon/video/7605658515230756103?_r=1&_d=secCgYIASAHKAESPgo8%2FnP5Vu%2B42jjYPCVm1DH1TyVqtruaOs7Th3ZrV%2BtiI9UMQyJRTr6T9jyI%2FcHGYF4iFU4VmaxqUJkL%2FexKGgA%3D&_svg=1&checksum=f85219817ff9cd80ef96cb0d8c041974d359fdb939c02efa3b2f2547f0fd6b3b&enable_card_refactor=1&item_author_type=1&link_reflow_popup_iteration_sharer=%7B%22dynamic_cover%22%3A1%2C%22profile_clickable%22%3A1%2C%22click_empty_to_play%22%3A1%2C%22follow_to_play_duration%22%3A-1%7D&mid=7515887400574569238&preview_pb=0&region=PH&sec_user_id=MS4wLjABAAAAB4ZZcBHAv6aglYag9Xr07DWGXrMF6fJBEjjKP0LSpK498ehF4emcwx_pHVTDqqJd&share_app_id=1180&share_item_id=7605658515230756103&share_link_id=9A723100-8978-4344-8B0D-3C7DED8F5EA0&share_region=PH&share_scene=2&sharer_language=en&social_share_type=0&source=h5_t&timestamp=1770830473&tt_from=copy&u_code=ec96c824h673ei&ug_btm=b2878&user_id=7328330655016092678&utm_campaign=client_share&utm_medium=ios&utm_source=copy" class="btn">Open My Heart 💌</a>
+
+    <form class="love-form">
+      <h3>Send Your Message to Me</h3>
+      <input type="text" placeholder="Your Name" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">❤️❤️❤️ Send Love ❤️❤️❤️</button>
+    </form>
+  </div>
+
+<div class="floating-hearts"></div>
+
+<script>
+
+const heartsContainer = document.querySelector('.floating-hearts');
+
+function createFloatingHeart() {
+  const heart = document.createElement('span');
+  heart.innerHTML = '💖';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.animationDuration = 3 + Math.random() * 5 + 's';
+  heart.style.fontSize = 16 + Math.random() * 20 + 'px';
+
+  heartsContainer.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 8000);
+}
+
+setInterval(createFloatingHeart, 400);
+
+document.addEventListener('mousemove', (e) => {
+  const heart = document.createElement('div');
+  heart.className = 'cursor-heart';
+  heart.innerHTML = 'Manuzon ❤️';
+  heart.style.left = e.clientX + 'px';
+  heart.style.top = e.clientY + 'px';
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 1000);
+});
+</script>
+
+
+
+</body>
+</html>
